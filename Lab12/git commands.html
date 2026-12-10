@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Команди Git</title>
+
+<style>
+    body {
+        background-color: #E8EFE5;
+        color: #293C35;
+        font-family: Arial, sans-serif;
+        margin: 30px auto;
+        max-width: 1000px;
+        padding: 20px;
+    }
+
+    h1 {
+        color: #943E45;
+        text-align: center;
+    }
+
+    h2 {
+        background-color: #658C88;
+        color: white;
+        padding: 12px;
+        border-radius: 5px;
+    }
+
+    ul {
+        background-color: white;
+        padding: 25px 40px;
+        border-radius: 5px;
+    }
+
+    li {
+        margin-bottom: 12px;
+        line-height: 1.5;
+    }
+
+    b {
+        color: #943E45;
+        font-family: Consolas, monospace;
+    }
+
+    a {
+        color: #658C88;
+    }
+
+    a:hover {
+        color: #943E45;
+    }
+</style>
+
+</head>
+<body>
+
+    <h1>Основні команди Git</h1>
+
+    <h2>Create a Repository</h2>
+
+    <ul>
+        <li>
+            <b>git init [project name]</b> —
+            створення нового локального репозиторію.
+        </li>
+
+        <li>
+            <b>git clone my_url</b> —
+            клонування віддаленого репозиторію.
+        </li>
+    </ul>
+
+<h2>Observe your Repository</h2>
+
+<ul>
+    <li><b>git status</b> — перегляд стану репозиторію.</li>
+
+    <li><b>git diff</b> — перегляд непідготовлених змін.</li>
+
+    <li><b>git diff --cached</b> — перегляд змін, підготовлених до коміту.</li>
+
+    <li><b>git diff HEAD</b> — перегляд змін відносно останнього коміту.</li>
+
+    <li><b>git diff commit1 commit2</b> — порівняння двох комітів.</li>
+
+    <li><b>git blame [file]</b> — перегляд авторства рядків файлу.</li>
+
+    <li><b>git show [commit]:[file]</b> — перегляд файлу з певного коміту.</li>
+
+    <li><b>git log</b> — перегляд історії комітів.</li>
+
+    <li><b>git log -p [file/directory]</b> — перегляд історії змін файлу або каталогу.</li>
+</ul>
+
+<h2>Working with Branches</h2>
+
+<ul>
+    <li><b>git branch</b> — перегляд локальних гілок.</li>
+
+    <li><b>git branch -av</b> — перегляд усіх гілок та їхніх останніх комітів.</li>
+
+    <li><b>git checkout my_branch</b> — перемикання на іншу гілку.</li>
+
+    <li><b>git branch new_branch</b> — створення нової гілки.</li>
+
+    <li><b>git branch -d my_branch</b> — видалення гілки.</li>
+
+    <li><b>git checkout branch_b</b> — перемикання на гілку branch_b.</li>
+
+    <li><b>git merge branch_a</b> — об'єднання гілки branch_a з поточною.</li>
+
+    <li><b>git tag my_tag</b> — створення мітки для коміту.</li>
+</ul>
+
+<h2>Make a Change</h2>
+
+<ul>
+    <li><b>git add [file]</b> — підготовка окремого файлу до коміту.</li>
+
+    <li><b>git add .</b> — підготовка всіх змін до коміту.</li>
+
+    <li><b>git commit -m "commit message"</b> — створення коміту з повідомленням.</li>
+
+    <li><b>git commit -am "commit message"</b> — збереження змін у вже відстежуваних файлах.</li>
+
+    <li><b>git reset [file]</b> — скасування підготовки файлу до коміту.</li>
+
+    <li><b>git reset --hard</b> — скидання незбережених змін у відстежуваних файлах.</li>
+</ul>
+
+
+<h2>Synchronize</h2>
+
+<ul>
+    <li><b>git fetch</b> — отримання змін із віддаленого репозиторію без їх об'єднання.</li>
+
+    <li><b>git pull</b> — отримання та інтеграція змін із віддаленого репозиторію.</li>
+
+    <li><b>git pull --rebase</b> — отримання змін із перенесенням локальних комітів поверх віддалених.</li>
+
+    <li><b>git push</b> — відправлення локальних комітів до віддаленого репозиторію.</li>
+</ul>
+
+
+<h2>Finally</h2>
+
+<ul>
+    <li><b>git command --help</b> — отримання довідки щодо певної команди Git.</li>
+
+    <li>
+        <a href="https://training.github.com/" target="_blank">
+            Навчальні матеріали GitHub
+        </a>
+    </li>
+</ul>
+
+</body>
+</html>
