@@ -1,0 +1,76 @@
+
+<HTML>
+<HEAD>
+    <TITLE>Реєстрація на курси дизайну</TITLE>
+    <META CHARSET="UTF-8">
+</HEAD>
+
+<BODY BGCOLOR="#E8EFE5" TEXT="#293C35">
+
+<H2 ALIGN="CENTER">
+    <FONT COLOR="#943E45">
+        Завдання 2. Реєстрація на курси дизайну
+    </FONT>
+</H2>
+
+<FORM ACTION="result.htm" TARGET="_blank">
+
+    <P>Ваше ім'я:
+    <INPUT TYPE="text" NAME="name" SIZE="30" MAXLENGTH="40">
+    </P>
+
+    <P>Навчальний пароль:
+    <INPUT TYPE="password" SIZE="20" MAXLENGTH="20">
+    </P>
+
+    <P>Оберіть напрям навчання:
+    <SELECT NAME="course">
+        <OPTION>Графічний дизайн</OPTION>
+        <OPTION>UI/UX дизайн</OPTION>
+        <OPTION>3D-моделювання</OPTION>
+        <OPTION>Вебдизайн</OPTION>
+    </SELECT>
+    </P>
+
+    <P>Оберіть формат навчання:</P>
+
+    <INPUT TYPE="radio" NAME="format" VALUE="online" CHECKED>
+    Онлайн<BR>
+
+    <INPUT TYPE="radio" NAME="format" VALUE="offline">
+    Офлайн<BR>
+
+    <P>Якими програмами Ви володієте?</P>
+
+    <INPUT TYPE="checkbox" NAME="skill" VALUE="figma">
+    Figma<BR>
+
+    <INPUT TYPE="checkbox" NAME="skill" VALUE="blender">
+    Blender<BR>
+
+    <INPUT TYPE="checkbox" NAME="skill" VALUE="photoshop">
+    Photoshop<BR>
+
+    <INPUT TYPE="checkbox" NAME="skill" VALUE="autocad">
+    AutoCAD<BR>
+
+    <P>Чому Ви бажаєте навчатися на курсах?</P>
+
+    <TEXTAREA NAME="comment" COLS="50" ROWS="5"></TEXTAREA>
+
+    <P>Прикріпіть приклад своєї роботи:
+    <INPUT TYPE="file" NAME="portfolio" ACCEPT="image/*">
+    </P>
+
+    <P>
+    <INPUT TYPE="button" VALUE="Показати поточну дату"
+           ONCLICK="alert(Date());">
+    </P>
+
+    <INPUT TYPE="submit" VALUE="Зареєструватися">
+    <INPUT TYPE="reset" VALUE="Очистити форму">
+
+</FORM>
+
+</BODY>
+</HTML>

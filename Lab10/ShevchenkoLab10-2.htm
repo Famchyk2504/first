@@ -1,0 +1,225 @@
+
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+    <TITLE>Адаптивна розмітка Flexbox</TITLE>
+    <META CHARSET="UTF-8">
+    <META NAME="viewport"
+          CONTENT="width=device-width, initial-scale=1.0">
+
+    <STYLE>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .wrapper {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            gap: 3px;
+        }
+
+        .main {
+            display: flex;
+            flex: 4;
+            gap: 3px;
+        }
+
+        .left {
+            display: flex;
+            flex-direction: column;
+            flex: 4;
+            gap: 3px;
+        }
+
+        .middle {
+            display: flex;
+            flex: 5;
+            gap: 3px;
+        }
+
+        .column {
+            display: flex;
+            flex-direction: column;
+            flex: 3;
+            gap: 3px;
+        }
+
+        .row {
+            display: flex;
+            flex: 4;
+            gap: 3px;
+        }
+
+        .block {
+            border: 1px solid white;
+        }
+
+        .blue {
+            background-color: #5996CC;
+            flex: 3;
+        }
+
+        .gray {
+            background-color: #728184;
+            flex: 1;
+        }
+
+        .yellow {
+            background-color: #FFBF00;
+            flex: 2;
+        }
+
+        .cyan {
+            background-color: #55C7CA;
+            flex: 1;
+        }
+
+        .red {
+            background-color: #E36B6B;
+            flex: 1;
+        }
+
+        .green {
+            background-color: #319F77;
+            flex: 5;
+        }
+
+        .orange {
+            background-color: #BD580D;
+            flex: 1;
+        }
+
+        @media (min-width: 1200px) {
+            .left {
+                flex: 4;
+            }
+        }
+
+        @media (min-width: 950px) and (max-width: 1199px) {
+            .left {
+                flex: 3;
+            }
+        }
+
+        @media (min-width: 750px) and (max-width: 949px) {
+            .left {
+                flex: 2;
+            }
+
+            .column {
+                flex: 2;
+            }
+        }
+
+        @media (min-width: 500px) and (max-width: 749px) {
+            .main {
+                flex-direction: column;
+                flex: 6;
+            }
+
+            .left {
+                flex: 5;
+            }
+
+            .gray {
+                flex: 1;
+            }
+
+            .middle {
+                flex-direction: column;
+            }
+
+            .yellow {
+                flex: 1;
+            }
+
+            .column {
+                flex: 2;
+            }
+        }
+
+        @media (max-width: 499px) {
+            .main, .middle, .row {
+                flex-direction: column;
+            }
+
+            .main {
+                flex: 6;
+            }
+
+            .left {
+                flex: 5;
+            }
+
+            .blue {
+                flex: 1;
+            }
+
+            .middle {
+                flex: 4;
+            }
+
+            .column {
+                flex: 3;
+            }
+
+            .row {
+                flex: 2;
+            }
+
+            .green, .yellow, .gray {
+                flex: 1;
+            }
+        }
+
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<DIV CLASS="wrapper">
+
+    <DIV CLASS="main">
+
+        <DIV CLASS="left">
+
+            <DIV CLASS="block blue"></DIV>
+
+            <DIV CLASS="middle">
+
+                <DIV CLASS="column">
+
+                    <DIV CLASS="row">
+
+                        <DIV CLASS="block cyan"></DIV>
+
+                        <DIV CLASS="block red"></DIV>
+
+                    </DIV>
+
+                    <DIV CLASS="block green"></DIV>
+
+                </DIV>
+
+                <DIV CLASS="block yellow"></DIV>
+
+            </DIV>
+
+        </DIV>
+
+        <DIV CLASS="block gray"></DIV>
+
+    </DIV>
+
+    <DIV CLASS="block orange"></DIV>
+
+</DIV>
+
+</BODY>
+</HTML>

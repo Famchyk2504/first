@@ -1,0 +1,68 @@
+
+<HTML>
+<HEAD>
+    <TITLE>Анкета студента</TITLE>
+    <META CHARSET="UTF-8">
+</HEAD>
+
+<BODY BGCOLOR="#E8EFE5" TEXT="#293C35">
+
+<H2 ALIGN="CENTER">
+    <FONT COLOR="#943E45">
+        Завдання 1. Анкета студента
+    </FONT>
+</H2>
+
+<FORM ACTION="result.htm" TARGET="_blank" METHOD="GET">
+
+    <P>Ваше ім'я:
+    <INPUT TYPE="text" NAME="name" SIZE="40" MAXLENGTH="40">
+    </P>
+
+    <P>Ваша стать:
+    <INPUT TYPE="radio" NAME="pol" VALUE="male"> Чоловіча
+    <INPUT TYPE="radio" NAME="pol" VALUE="female"> Жіноча
+    </P>
+
+    <P>На якому курсі Ви навчаєтесь?
+    <SELECT NAME="curs" SIZE="1">
+        <OPTION VALUE="1" SELECTED>Перший</OPTION>
+        <OPTION VALUE="2">Другий</OPTION>
+        <OPTION VALUE="3">Третій</OPTION>
+        <OPTION VALUE="4">Четвертий</OPTION>
+        <OPTION VALUE="5">П'ятий</OPTION>
+    </SELECT>
+    </P>
+
+    <P>Які дисципліни Ви вивчаєте?</P>
+
+    <INPUT TYPE="checkbox" NAME="web" VALUE="yes" CHECKED>
+    WEB-програмування<BR>
+
+    <INPUT TYPE="checkbox" NAME="database" VALUE="yes">
+    Бази даних<BR>
+
+    <INPUT TYPE="checkbox" NAME="networks" VALUE="yes">
+    Комп'ютерні мережі<BR>
+
+    <INPUT TYPE="checkbox" NAME="python" VALUE="yes">
+    Програмування Python<BR>
+
+    <INPUT TYPE="checkbox" NAME="english" VALUE="yes">
+    Англійська мова<BR>
+
+    <P>Напишіть декілька слів про себе:</P>
+
+    <TEXTAREA NAME="about" ROWS="6" COLS="60" WRAP="off"></TEXTAREA>
+
+    <P>Прикріпіть фотографію:
+    <INPUT TYPE="file" NAME="friend" ACCEPT="image/*">
+    </P>
+
+    <INPUT TYPE="submit" VALUE="Відіслати дані">
+    <INPUT TYPE="reset" VALUE="Очистити форму">
+
+</FORM>
+
+</BODY>
+</HTML>

@@ -1,0 +1,140 @@
+
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+    <TITLE>Адаптивна розмітка Grid Layout</TITLE>
+    <META CHARSET="UTF-8">
+    <META NAME="viewport"
+          CONTENT="width=device-width, initial-scale=1.0">
+
+    <STYLE>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .wrapper {
+            display: grid;
+            height: 100vh;
+            gap: 3px;
+
+            grid-template-columns: 24fr 24fr 32fr 20fr;
+            grid-template-rows: 30fr 22fr 28fr 20fr;
+
+            grid-template-areas:
+                "blue blue blue gray"
+                "cyan red yellow gray"
+                "green green yellow gray"
+                "orange orange orange orange";
+        }
+
+        .block {
+            border: 1px solid white;
+        }
+
+        .blue {
+            background-color: #5996CC;
+            grid-area: blue;
+        }
+
+        .gray {
+            background-color: #728184;
+            grid-area: gray;
+        }
+
+        .yellow {
+            background-color: #FFBF00;
+            grid-area: yellow;
+        }
+
+        .cyan {
+            background-color: #55C7CA;
+            grid-area: cyan;
+        }
+
+        .red {
+            background-color: #E36B6B;
+            grid-area: red;
+        }
+
+        .green {
+            background-color: #319F77;
+            grid-area: green;
+        }
+
+        .orange {
+            background-color: #BD580D;
+            grid-area: orange;
+        }
+
+        @media (min-width: 1200px) {
+            .wrapper {
+                grid-template-columns: 24fr 24fr 32fr 20fr;
+            }
+        }
+
+        @media (min-width: 950px) and (max-width: 1199px) {
+            .wrapper {
+                grid-template-columns: 22fr 22fr 31fr 25fr;
+            }
+        }
+
+        @media (min-width: 750px) and (max-width: 949px) {
+            .wrapper {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (min-width: 500px) and (max-width: 749px) {
+            .wrapper {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(5, 1fr);
+
+                grid-template-areas:
+                    "blue blue"
+                    "cyan red"
+                    "green green"
+                    "yellow gray"
+                    "orange orange";
+            }
+        }
+
+        @media (max-width: 499px) {
+            .wrapper {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(7, 1fr);
+
+                grid-template-areas:
+                    "blue"
+                    "cyan"
+                    "red"
+                    "green"
+                    "yellow"
+                    "gray"
+                    "orange";
+            }
+        }
+
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<DIV CLASS="wrapper">
+
+    <DIV CLASS="block blue"></DIV>
+    <DIV CLASS="block cyan"></DIV>
+    <DIV CLASS="block red"></DIV>
+    <DIV CLASS="block green"></DIV>
+    <DIV CLASS="block yellow"></DIV>
+    <DIV CLASS="block gray"></DIV>
+    <DIV CLASS="block orange"></DIV>
+
+</DIV>
+
+</BODY>
+</HTML>

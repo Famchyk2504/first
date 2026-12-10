@@ -1,0 +1,168 @@
+
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+    <TITLE>Адаптивна розмітка Float</TITLE>
+    <META CHARSET="UTF-8">
+    <META NAME="viewport"
+          CONTENT="width=device-width, initial-scale=1.0">
+
+    <STYLE>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        .block {
+            float: left;
+            border: 1px solid white;
+            margin: 1.5px;
+        }
+
+        .blue {
+            background-color: #5996CC;
+            width: calc(80% - 3px);
+            height: calc(30vh - 3px);
+        }
+
+        .gray {
+            background-color: #728184;
+            float: right;
+            width: calc(20% - 3px);
+            height: calc(80vh - 3px);
+        }
+
+        .yellow {
+            background-color: #FFBF00;
+            float: right;
+            width: calc(32% - 3px);
+            height: calc(50vh - 3px);
+        }
+
+        .cyan {
+            background-color: #55C7CA;
+            width: calc(24% - 3px);
+            height: calc(22vh - 3px);
+        }
+
+        .red {
+            background-color: #E36B6B;
+            width: calc(24% - 3px);
+            height: calc(22vh - 3px);
+        }
+
+        .green {
+            background-color: #319F77;
+            width: calc(48% - 3px);
+            height: calc(28vh - 3px);
+        }
+
+        .orange {
+            background-color: #BD580D;
+            clear: both;
+            width: calc(100% - 3px);
+            height: calc(20vh - 3px);
+        }
+
+        @media (min-width: 1200px) {
+            .wrapper {
+                width: 100%;
+            }
+        }
+
+        @media (min-width: 950px) and (max-width: 1199px) {
+            .blue {
+                height: calc(25vh - 3px);
+            }
+
+            .yellow {
+                height: calc(55vh - 3px);
+            }
+
+            .green {
+                height: calc(33vh - 3px);
+            }
+        }
+
+        @media (min-width: 750px) and (max-width: 949px) {
+            .blue {
+                width: calc(75% - 3px);
+            }
+
+            .gray {
+                width: calc(25% - 3px);
+            }
+
+            .yellow {
+                width: calc(25% - 3px);
+            }
+
+            .cyan, .red {
+                width: calc(25% - 3px);
+            }
+
+            .green {
+                width: calc(50% - 3px);
+            }
+        }
+
+        @media (min-width: 500px) and (max-width: 749px) {
+            .blue, .orange {
+                width: calc(100% - 3px);
+                height: calc(20vh - 3px);
+            }
+
+            .gray, .yellow {
+                float: left;
+                width: calc(50% - 3px);
+                height: calc(20vh - 3px);
+            }
+
+            .cyan, .red {
+                width: calc(50% - 3px);
+                height: calc(20vh - 3px);
+            }
+
+            .green {
+                width: calc(100% - 3px);
+                height: calc(20vh - 3px);
+            }
+        }
+
+        @media (max-width: 499px) {
+            .block {
+                float: none;
+                width: calc(100% - 3px);
+                height: calc(100vh / 7 - 3px);
+                margin: 0 1.5px 3px;
+            }
+        }
+
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<DIV CLASS="wrapper">
+
+    <DIV CLASS="block gray"></DIV>
+    <DIV CLASS="block blue"></DIV>
+    <DIV CLASS="block yellow"></DIV>
+    <DIV CLASS="block cyan"></DIV>
+    <DIV CLASS="block red"></DIV>
+    <DIV CLASS="block green"></DIV>
+    <DIV CLASS="block orange"></DIV>
+
+</DIV>
+
+</BODY>
+</HTML>
